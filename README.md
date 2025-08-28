@@ -17,4 +17,4 @@ Play the classic puzzle where the goal is to move all disks from the left tower 
 ---
 
 ## 🖼️ Demo
-tower-of-hanoi-hazel.vercel.app
+[Click here for Live Demo](https://tower-of-hanoi-hazel.vercel.app/)
