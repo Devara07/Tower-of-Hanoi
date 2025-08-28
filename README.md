@@ -1,12 +1,20 @@
-# React + Vite
+# 🧩 Tower of Hanoi (React + Tailwind)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive **Tower of Hanoi puzzle** built with React and TailwindCSS.  
+Play the classic puzzle where the goal is to move all disks from the left tower to the right tower following the rules.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎮 Features
+- 5 disks with different sizes and colors  
+- Click-to-select and move tower interaction  
+- Valid move enforcement (no larger disk on smaller one)  
+- Move counter to track your progress  
+- Win detection with congratulatory message  
+- Reset button to restart the game  
+- Simple "How to Play" guide included  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🖼️ Demo
+tower-of-hanoi-hazel.vercel.app
